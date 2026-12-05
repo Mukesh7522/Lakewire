@@ -1,0 +1,255 @@
+{
+ "generated_at": "2026-12-05T14:32:22.730890+00:00",
+ "rows": [
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-03",
+   "edits": 239,
+   "distinct_editors": 63,
+   "rapid_alternations": 138,
+   "bytes_swing": 73908,
+   "conflict_score": 690
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Hammer",
+   "event_date": "2026-12-03",
+   "edits": 180,
+   "distinct_editors": 87,
+   "rapid_alternations": 112,
+   "bytes_swing": 71690,
+   "conflict_score": 560
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-02",
+   "edits": 184,
+   "distinct_editors": 58,
+   "rapid_alternations": 104,
+   "bytes_swing": 55149,
+   "conflict_score": 520
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Warren Buffett",
+   "event_date": "2026-12-02",
+   "edits": 160,
+   "distinct_editors": 79,
+   "rapid_alternations": 104,
+   "bytes_swing": 14398,
+   "conflict_score": 520
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Hammer",
+   "event_date": "2026-12-02",
+   "edits": 191,
+   "distinct_editors": 75,
+   "rapid_alternations": 101,
+   "bytes_swing": 24485,
+   "conflict_score": 505
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-03",
+   "edits": 188,
+   "distinct_editors": 10,
+   "rapid_alternations": 98,
+   "bytes_swing": 73428,
+   "conflict_score": 490
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:WikiProject Articles for creation/Help desk",
+   "event_date": "2026-12-02",
+   "edits": 134,
+   "distinct_editors": 29,
+   "rapid_alternations": 75,
+   "bytes_swing": 116329,
+   "conflict_score": 375
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Michael Caine",
+   "event_date": "2026-12-02",
+   "edits": 130,
+   "distinct_editors": 80,
+   "rapid_alternations": 73,
+   "bytes_swing": 10269,
+   "conflict_score": 365
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-02",
+   "edits": 144,
+   "distinct_editors": 7,
+   "rapid_alternations": 72,
+   "bytes_swing": 63883,
+   "conflict_score": 360
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-04",
+   "edits": 164,
+   "distinct_editors": 6,
+   "rapid_alternations": 72,
+   "bytes_swing": 70357,
+   "conflict_score": 360
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-04",
+   "edits": 116,
+   "distinct_editors": 42,
+   "rapid_alternations": 69,
+   "bytes_swing": 35447,
+   "conflict_score": 345
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Teahouse",
+   "event_date": "2026-12-03",
+   "edits": 118,
+   "distinct_editors": 53,
+   "rapid_alternations": 65,
+   "bytes_swing": 135749,
+   "conflict_score": 325
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:In the news/Candidates",
+   "event_date": "2026-12-02",
+   "edits": 98,
+   "distinct_editors": 49,
+   "rapid_alternations": 57,
+   "bytes_swing": 48296,
+   "conflict_score": 285
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-03",
+   "edits": 101,
+   "distinct_editors": 29,
+   "rapid_alternations": 57,
+   "bytes_swing": 64027,
+   "conflict_score": 285
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-02",
+   "edits": 113,
+   "distinct_editors": 37,
+   "rapid_alternations": 55,
+   "bytes_swing": 69611,
+   "conflict_score": 275
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Teahouse",
+   "event_date": "2026-12-02",
+   "edits": 111,
+   "distinct_editors": 51,
+   "rapid_alternations": 55,
+   "bytes_swing": 37075,
+   "conflict_score": 275
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Hammer",
+   "event_date": "2026-12-04",
+   "edits": 112,
+   "distinct_editors": 51,
+   "rapid_alternations": 51,
+   "bytes_swing": 42409,
+   "conflict_score": 255
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Village pump (WMF)",
+   "event_date": "2026-12-03",
+   "edits": 79,
+   "distinct_editors": 32,
+   "rapid_alternations": 49,
+   "bytes_swing": 49217,
+   "conflict_score": 245
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrators' noticeboard/Incidents",
+   "event_date": "2026-12-04",
+   "edits": 90,
+   "distinct_editors": 31,
+   "rapid_alternations": 44,
+   "bytes_swing": 181123,
+   "conflict_score": 220
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Redirects for discussion/Log/2026 December 3",
+   "event_date": "2026-12-03",
+   "edits": 108,
+   "distinct_editors": 22,
+   "rapid_alternations": 41,
+   "bytes_swing": 104514,
+   "conflict_score": 205
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Requests for page protection/Increase",
+   "event_date": "2026-12-03",
+   "edits": 104,
+   "distinct_editors": 48,
+   "rapid_alternations": 40,
+   "bytes_swing": 60498,
+   "conflict_score": 200
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Usernames for administrator attention",
+   "event_date": "2026-12-03",
+   "edits": 85,
+   "distinct_editors": 27,
+   "rapid_alternations": 38,
+   "bytes_swing": 25999,
+   "conflict_score": 190
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Edit filter/False positives/Reports",
+   "event_date": "2026-12-04",
+   "edits": 77,
+   "distinct_editors": 23,
+   "rapid_alternations": 37,
+   "bytes_swing": 71511,
+   "conflict_score": 185
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Usernames for administrator attention",
+   "event_date": "2026-12-02",
+   "edits": 71,
+   "distinct_editors": 20,
+   "rapid_alternations": 34,
+   "bytes_swing": 17597,
+   "conflict_score": 170
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Deaths in 2026",
+   "event_date": "2026-12-03",
+   "edits": 86,
+   "distinct_editors": 31,
+   "rapid_alternations": 34,
+   "bytes_swing": 13054,
+   "conflict_score": 170
+  }
+ ]
+}
