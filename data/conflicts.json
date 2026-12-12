@@ -1,0 +1,255 @@
+{
+ "generated_at": "2026-12-12T09:03:14.848811+00:00",
+ "rows": [
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-10",
+   "edits": 228,
+   "distinct_editors": 64,
+   "rapid_alternations": 139,
+   "bytes_swing": 80104,
+   "conflict_score": 695
+  },
+  {
+   "wiki": "eswiki",
+   "title": "Hugo Camberos",
+   "event_date": "2026-12-11",
+   "edits": 143,
+   "distinct_editors": 73,
+   "rapid_alternations": 133,
+   "bytes_swing": 19494,
+   "conflict_score": 665
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-11",
+   "edits": 199,
+   "distinct_editors": 60,
+   "rapid_alternations": 114,
+   "bytes_swing": 54377,
+   "conflict_score": 570
+  },
+  {
+   "wiki": "enwiki",
+   "title": "The Game Awards 2026",
+   "event_date": "2026-12-11",
+   "edits": 161,
+   "distinct_editors": 43,
+   "rapid_alternations": 97,
+   "bytes_swing": 49182,
+   "conflict_score": 485
+  },
+  {
+   "wiki": "enwiki",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "event_date": "2026-12-12",
+   "edits": 122,
+   "distinct_editors": 55,
+   "rapid_alternations": 95,
+   "bytes_swing": 12956,
+   "conflict_score": 475
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:In the news/Candidates",
+   "event_date": "2026-12-11",
+   "edits": 176,
+   "distinct_editors": 61,
+   "rapid_alternations": 85,
+   "bytes_swing": 85165,
+   "conflict_score": 425
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Talk:2026 Milwaukee Islamic Dawa Center shooting",
+   "event_date": "2026-12-12",
+   "edits": 114,
+   "distinct_editors": 32,
+   "rapid_alternations": 75,
+   "bytes_swing": 28499,
+   "conflict_score": 375
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Eamonn Holmes",
+   "event_date": "2026-12-10",
+   "edits": 129,
+   "distinct_editors": 51,
+   "rapid_alternations": 75,
+   "bytes_swing": 10237,
+   "conflict_score": 375
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Usernames for administrator attention",
+   "event_date": "2026-12-10",
+   "edits": 131,
+   "distinct_editors": 30,
+   "rapid_alternations": 71,
+   "bytes_swing": 39349,
+   "conflict_score": 355
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrators' noticeboard/Incidents",
+   "event_date": "2026-12-10",
+   "edits": 127,
+   "distinct_editors": 59,
+   "rapid_alternations": 70,
+   "bytes_swing": 108246,
+   "conflict_score": 350
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Teahouse",
+   "event_date": "2026-12-11",
+   "edits": 139,
+   "distinct_editors": 62,
+   "rapid_alternations": 66,
+   "bytes_swing": 63698,
+   "conflict_score": 330
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-11",
+   "edits": 118,
+   "distinct_editors": 28,
+   "rapid_alternations": 64,
+   "bytes_swing": 75677,
+   "conflict_score": 320
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:In the news/Candidates",
+   "event_date": "2026-12-10",
+   "edits": 117,
+   "distinct_editors": 41,
+   "rapid_alternations": 63,
+   "bytes_swing": 63561,
+   "conflict_score": 315
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Requests for page protection/Increase",
+   "event_date": "2026-12-11",
+   "edits": 152,
+   "distinct_editors": 54,
+   "rapid_alternations": 62,
+   "bytes_swing": 106335,
+   "conflict_score": 310
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-10",
+   "edits": 124,
+   "distinct_editors": 6,
+   "rapid_alternations": 57,
+   "bytes_swing": 55735,
+   "conflict_score": 285
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrators' noticeboard/Incidents",
+   "event_date": "2026-12-11",
+   "edits": 101,
+   "distinct_editors": 41,
+   "rapid_alternations": 57,
+   "bytes_swing": 68014,
+   "conflict_score": 285
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Usernames for administrator attention",
+   "event_date": "2026-12-11",
+   "edits": 111,
+   "distinct_editors": 32,
+   "rapid_alternations": 56,
+   "bytes_swing": 40329,
+   "conflict_score": 280
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Don McLean",
+   "event_date": "2026-12-11",
+   "edits": 132,
+   "distinct_editors": 56,
+   "rapid_alternations": 54,
+   "bytes_swing": 41630,
+   "conflict_score": 270
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Don McLean",
+   "event_date": "2026-12-10",
+   "edits": 71,
+   "distinct_editors": 41,
+   "rapid_alternations": 52,
+   "bytes_swing": 2989,
+   "conflict_score": 260
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Talk:Killing of Jacky Jie Cai Liang",
+   "event_date": "2026-12-10",
+   "edits": 95,
+   "distinct_editors": 28,
+   "rapid_alternations": 48,
+   "bytes_swing": 41546,
+   "conflict_score": 240
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Thirty-eighth government of Israel",
+   "event_date": "2026-12-10",
+   "edits": 101,
+   "distinct_editors": 22,
+   "rapid_alternations": 47,
+   "bytes_swing": 14438,
+   "conflict_score": 235
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Jake Dickert",
+   "event_date": "2026-12-10",
+   "edits": 64,
+   "distinct_editors": 37,
+   "rapid_alternations": 47,
+   "bytes_swing": 11683,
+   "conflict_score": 235
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Requests for page protection/Increase",
+   "event_date": "2026-12-10",
+   "edits": 125,
+   "distinct_editors": 45,
+   "rapid_alternations": 46,
+   "bytes_swing": 65082,
+   "conflict_score": 230
+  },
+  {
+   "wiki": "eswiki",
+   "title": "Charlie Kirk",
+   "event_date": "2026-12-10",
+   "edits": 53,
+   "distinct_editors": 29,
+   "rapid_alternations": 45,
+   "bytes_swing": 18768,
+   "conflict_score": 225
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-10",
+   "edits": 101,
+   "distinct_editors": 31,
+   "rapid_alternations": 44,
+   "bytes_swing": 82527,
+   "conflict_score": 220
+  }
+ ]
+}

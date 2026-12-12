@@ -1,0 +1,15 @@
+{
+ "generated_at": "2026-12-12T09:03:14.848811+00:00",
+ "rows": [
+  {
+   "built_at": "2026-12-12T09:03:11.478038+00:00",
+   "latest_event_ts": "2026-12-12T09:00:53.034000Z",
+   "events_last_hour": 8493,
+   "events_last_24h": 297383,
+   "events_total": 2052483,
+   "wikis": 5
+  }
+ ],
+ "lag_seconds": 141,
+ "mode": "lite"
+}
