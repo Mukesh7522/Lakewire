@@ -1,0 +1,255 @@
+{
+ "generated_at": "2026-12-19T18:43:30.042281+00:00",
+ "rows": [
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-17",
+   "edits": 320,
+   "distinct_editors": 9,
+   "rapid_alternations": 177,
+   "bytes_swing": 144183,
+   "conflict_score": 885
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrators' noticeboard",
+   "event_date": "2026-12-18",
+   "edits": 235,
+   "distinct_editors": 80,
+   "rapid_alternations": 163,
+   "bytes_swing": 171788,
+   "conflict_score": 815
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Avengers: Doomsday",
+   "event_date": "2026-12-18",
+   "edits": 237,
+   "distinct_editors": 91,
+   "rapid_alternations": 144,
+   "bytes_swing": 30014,
+   "conflict_score": 720
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-18",
+   "edits": 208,
+   "distinct_editors": 50,
+   "rapid_alternations": 122,
+   "bytes_swing": 54807,
+   "conflict_score": 610
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Avengers: Doomsday",
+   "event_date": "2026-12-17",
+   "edits": 188,
+   "distinct_editors": 80,
+   "rapid_alternations": 111,
+   "bytes_swing": 31374,
+   "conflict_score": 555
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-17",
+   "edits": 159,
+   "distinct_editors": 51,
+   "rapid_alternations": 89,
+   "bytes_swing": 43741,
+   "conflict_score": 445
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-18",
+   "edits": 181,
+   "distinct_editors": 9,
+   "rapid_alternations": 84,
+   "bytes_swing": 84919,
+   "conflict_score": 420
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Articles for improvement/Nominations",
+   "event_date": "2026-12-17",
+   "edits": 186,
+   "distinct_editors": 21,
+   "rapid_alternations": 71,
+   "bytes_swing": 108648,
+   "conflict_score": 355
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-18",
+   "edits": 113,
+   "distinct_editors": 35,
+   "rapid_alternations": 69,
+   "bytes_swing": 2365358,
+   "conflict_score": 345
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Teahouse",
+   "event_date": "2026-12-18",
+   "edits": 119,
+   "distinct_editors": 49,
+   "rapid_alternations": 68,
+   "bytes_swing": 77395,
+   "conflict_score": 340
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:In the news/Candidates",
+   "event_date": "2026-12-17",
+   "edits": 117,
+   "distinct_editors": 41,
+   "rapid_alternations": 63,
+   "bytes_swing": 72781,
+   "conflict_score": 315
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Avengers: Doomsday",
+   "event_date": "2026-12-19",
+   "edits": 126,
+   "distinct_editors": 56,
+   "rapid_alternations": 60,
+   "bytes_swing": 19460,
+   "conflict_score": 300
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Impeachment trial of Sara Duterte",
+   "event_date": "2026-12-17",
+   "edits": 101,
+   "distinct_editors": 28,
+   "rapid_alternations": 56,
+   "bytes_swing": 34702,
+   "conflict_score": 280
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Epstein Files Transparency Act II",
+   "event_date": "2026-12-17",
+   "edits": 69,
+   "distinct_editors": 39,
+   "rapid_alternations": 49,
+   "bytes_swing": 29997,
+   "conflict_score": 245
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Talk:Santa Claus",
+   "event_date": "2026-12-17",
+   "edits": 87,
+   "distinct_editors": 34,
+   "rapid_alternations": 45,
+   "bytes_swing": 39185,
+   "conflict_score": 225
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Talk:Killing of Jacky Liang",
+   "event_date": "2026-12-18",
+   "edits": 107,
+   "distinct_editors": 15,
+   "rapid_alternations": 45,
+   "bytes_swing": 95886,
+   "conflict_score": 225
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia talk:Wikipedia Signpost/2026-12-17/Opinion",
+   "event_date": "2026-12-18",
+   "edits": 109,
+   "distinct_editors": 49,
+   "rapid_alternations": 44,
+   "bytes_swing": 58885,
+   "conflict_score": 220
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Requests for page protection/Increase",
+   "event_date": "2026-12-17",
+   "edits": 111,
+   "distinct_editors": 44,
+   "rapid_alternations": 43,
+   "bytes_swing": 73442,
+   "conflict_score": 215
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Deaths in 2026",
+   "event_date": "2026-12-17",
+   "edits": 101,
+   "distinct_editors": 32,
+   "rapid_alternations": 42,
+   "bytes_swing": 12812,
+   "conflict_score": 210
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-17",
+   "edits": 72,
+   "distinct_editors": 27,
+   "rapid_alternations": 40,
+   "bytes_swing": 48911,
+   "conflict_score": 200
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia talk:Wikipedia Signpost/2026-12-17/Opinion",
+   "event_date": "2026-12-17",
+   "edits": 56,
+   "distinct_editors": 31,
+   "rapid_alternations": 39,
+   "bytes_swing": 27474,
+   "conflict_score": 195
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Articles for improvement/Nominations",
+   "event_date": "2026-12-18",
+   "edits": 89,
+   "distinct_editors": 17,
+   "rapid_alternations": 36,
+   "bytes_swing": 49749,
+   "conflict_score": 180
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Arbitration/Requests/Case",
+   "event_date": "2026-12-18",
+   "edits": 75,
+   "distinct_editors": 32,
+   "rapid_alternations": 36,
+   "bytes_swing": 39713,
+   "conflict_score": 180
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Sara Duterte",
+   "event_date": "2026-12-17",
+   "edits": 62,
+   "distinct_editors": 33,
+   "rapid_alternations": 35,
+   "bytes_swing": 17592,
+   "conflict_score": 175
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Teahouse",
+   "event_date": "2026-12-17",
+   "edits": 78,
+   "distinct_editors": 38,
+   "rapid_alternations": 35,
+   "bytes_swing": 104076,
+   "conflict_score": 175
+  }
+ ]
+}
