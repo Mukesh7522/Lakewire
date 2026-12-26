@@ -1,0 +1,2925 @@
+{
+ "generated_at": "2026-12-26T19:34:22.755921+00:00",
+ "rows": [
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-23T19:00:00Z",
+   "edits_total": 1001,
+   "bot_edits": 53,
+   "human_edits": 948,
+   "bot_share": 0.0529
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-23T19:00:00Z",
+   "edits_total": 6363,
+   "bot_edits": 981,
+   "human_edits": 5382,
+   "bot_share": 0.1542
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-23T19:00:00Z",
+   "edits_total": 835,
+   "bot_edits": 31,
+   "human_edits": 804,
+   "bot_share": 0.0371
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-23T19:00:00Z",
+   "edits_total": 1080,
+   "bot_edits": 318,
+   "human_edits": 762,
+   "bot_share": 0.2944
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-23T19:00:00Z",
+   "edits_total": 276,
+   "bot_edits": 52,
+   "human_edits": 224,
+   "bot_share": 0.1884
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-23T20:00:00Z",
+   "edits_total": 953,
+   "bot_edits": 56,
+   "human_edits": 897,
+   "bot_share": 0.0588
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-23T20:00:00Z",
+   "edits_total": 8080,
+   "bot_edits": 1527,
+   "human_edits": 6553,
+   "bot_share": 0.189
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-23T20:00:00Z",
+   "edits_total": 670,
+   "bot_edits": 41,
+   "human_edits": 629,
+   "bot_share": 0.0612
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-23T20:00:00Z",
+   "edits_total": 1347,
+   "bot_edits": 336,
+   "human_edits": 1011,
+   "bot_share": 0.2494
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-23T20:00:00Z",
+   "edits_total": 289,
+   "bot_edits": 52,
+   "human_edits": 237,
+   "bot_share": 0.1799
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-23T21:00:00Z",
+   "edits_total": 797,
+   "bot_edits": 57,
+   "human_edits": 740,
+   "bot_share": 0.0715
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-23T21:00:00Z",
+   "edits_total": 7479,
+   "bot_edits": 1879,
+   "human_edits": 5600,
+   "bot_share": 0.2512
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-23T21:00:00Z",
+   "edits_total": 518,
+   "bot_edits": 26,
+   "human_edits": 492,
+   "bot_share": 0.0502
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-23T21:00:00Z",
+   "edits_total": 1497,
+   "bot_edits": 309,
+   "human_edits": 1188,
+   "bot_share": 0.2064
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-23T21:00:00Z",
+   "edits_total": 405,
+   "bot_edits": 70,
+   "human_edits": 335,
+   "bot_share": 0.1728
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-23T22:00:00Z",
+   "edits_total": 824,
+   "bot_edits": 65,
+   "human_edits": 759,
+   "bot_share": 0.0789
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-23T22:00:00Z",
+   "edits_total": 7554,
+   "bot_edits": 2133,
+   "human_edits": 5421,
+   "bot_share": 0.2824
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-23T22:00:00Z",
+   "edits_total": 676,
+   "bot_edits": 41,
+   "human_edits": 635,
+   "bot_share": 0.0607
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-23T22:00:00Z",
+   "edits_total": 1541,
+   "bot_edits": 577,
+   "human_edits": 964,
+   "bot_share": 0.3744
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-23T22:00:00Z",
+   "edits_total": 414,
+   "bot_edits": 51,
+   "human_edits": 363,
+   "bot_share": 0.1232
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-23T23:00:00Z",
+   "edits_total": 743,
+   "bot_edits": 101,
+   "human_edits": 642,
+   "bot_share": 0.1359
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-23T23:00:00Z",
+   "edits_total": 5829,
+   "bot_edits": 993,
+   "human_edits": 4836,
+   "bot_share": 0.1704
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-23T23:00:00Z",
+   "edits_total": 783,
+   "bot_edits": 127,
+   "human_edits": 656,
+   "bot_share": 0.1622
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-23T23:00:00Z",
+   "edits_total": 1241,
+   "bot_edits": 482,
+   "human_edits": 759,
+   "bot_share": 0.3884
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-23T23:00:00Z",
+   "edits_total": 314,
+   "bot_edits": 50,
+   "human_edits": 264,
+   "bot_share": 0.1592
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T00:00:00Z",
+   "edits_total": 295,
+   "bot_edits": 39,
+   "human_edits": 256,
+   "bot_share": 0.1322
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T00:00:00Z",
+   "edits_total": 6296,
+   "bot_edits": 859,
+   "human_edits": 5437,
+   "bot_share": 0.1364
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T00:00:00Z",
+   "edits_total": 697,
+   "bot_edits": 78,
+   "human_edits": 619,
+   "bot_share": 0.1119
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T00:00:00Z",
+   "edits_total": 894,
+   "bot_edits": 428,
+   "human_edits": 466,
+   "bot_share": 0.4787
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T00:00:00Z",
+   "edits_total": 535,
+   "bot_edits": 51,
+   "human_edits": 484,
+   "bot_share": 0.0953
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T01:00:00Z",
+   "edits_total": 330,
+   "bot_edits": 48,
+   "human_edits": 282,
+   "bot_share": 0.1455
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T01:00:00Z",
+   "edits_total": 6306,
+   "bot_edits": 852,
+   "human_edits": 5454,
+   "bot_share": 0.1351
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T01:00:00Z",
+   "edits_total": 1035,
+   "bot_edits": 28,
+   "human_edits": 1007,
+   "bot_share": 0.0271
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T01:00:00Z",
+   "edits_total": 709,
+   "bot_edits": 347,
+   "human_edits": 362,
+   "bot_share": 0.4894
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T01:00:00Z",
+   "edits_total": 519,
+   "bot_edits": 52,
+   "human_edits": 467,
+   "bot_share": 0.1002
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T02:00:00Z",
+   "edits_total": 274,
+   "bot_edits": 146,
+   "human_edits": 128,
+   "bot_share": 0.5328
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T02:00:00Z",
+   "edits_total": 6778,
+   "bot_edits": 954,
+   "human_edits": 5824,
+   "bot_share": 0.1407
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T02:00:00Z",
+   "edits_total": 532,
+   "bot_edits": 23,
+   "human_edits": 509,
+   "bot_share": 0.0432
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T02:00:00Z",
+   "edits_total": 849,
+   "bot_edits": 535,
+   "human_edits": 314,
+   "bot_share": 0.6302
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T02:00:00Z",
+   "edits_total": 530,
+   "bot_edits": 81,
+   "human_edits": 449,
+   "bot_share": 0.1528
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T03:00:00Z",
+   "edits_total": 537,
+   "bot_edits": 423,
+   "human_edits": 114,
+   "bot_share": 0.7877
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T03:00:00Z",
+   "edits_total": 5688,
+   "bot_edits": 892,
+   "human_edits": 4796,
+   "bot_share": 0.1568
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T03:00:00Z",
+   "edits_total": 524,
+   "bot_edits": 31,
+   "human_edits": 493,
+   "bot_share": 0.0592
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T03:00:00Z",
+   "edits_total": 537,
+   "bot_edits": 355,
+   "human_edits": 182,
+   "bot_share": 0.6611
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T03:00:00Z",
+   "edits_total": 576,
+   "bot_edits": 61,
+   "human_edits": 515,
+   "bot_share": 0.1059
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T04:00:00Z",
+   "edits_total": 371,
+   "bot_edits": 233,
+   "human_edits": 138,
+   "bot_share": 0.628
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T04:00:00Z",
+   "edits_total": 7368,
+   "bot_edits": 2707,
+   "human_edits": 4661,
+   "bot_share": 0.3674
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T04:00:00Z",
+   "edits_total": 355,
+   "bot_edits": 23,
+   "human_edits": 332,
+   "bot_share": 0.0648
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T04:00:00Z",
+   "edits_total": 561,
+   "bot_edits": 396,
+   "human_edits": 165,
+   "bot_share": 0.7059
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T04:00:00Z",
+   "edits_total": 552,
+   "bot_edits": 66,
+   "human_edits": 486,
+   "bot_share": 0.1196
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T05:00:00Z",
+   "edits_total": 467,
+   "bot_edits": 232,
+   "human_edits": 235,
+   "bot_share": 0.4968
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T05:00:00Z",
+   "edits_total": 8036,
+   "bot_edits": 3511,
+   "human_edits": 4525,
+   "bot_share": 0.4369
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T05:00:00Z",
+   "edits_total": 305,
+   "bot_edits": 24,
+   "human_edits": 281,
+   "bot_share": 0.0787
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T05:00:00Z",
+   "edits_total": 697,
+   "bot_edits": 509,
+   "human_edits": 188,
+   "bot_share": 0.7303
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T05:00:00Z",
+   "edits_total": 539,
+   "bot_edits": 72,
+   "human_edits": 467,
+   "bot_share": 0.1336
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T06:00:00Z",
+   "edits_total": 657,
+   "bot_edits": 314,
+   "human_edits": 343,
+   "bot_share": 0.4779
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T06:00:00Z",
+   "edits_total": 6634,
+   "bot_edits": 3406,
+   "human_edits": 3228,
+   "bot_share": 0.5134
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T06:00:00Z",
+   "edits_total": 458,
+   "bot_edits": 38,
+   "human_edits": 420,
+   "bot_share": 0.083
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T06:00:00Z",
+   "edits_total": 685,
+   "bot_edits": 385,
+   "human_edits": 300,
+   "bot_share": 0.562
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T06:00:00Z",
+   "edits_total": 563,
+   "bot_edits": 61,
+   "human_edits": 502,
+   "bot_share": 0.1083
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T07:00:00Z",
+   "edits_total": 1045,
+   "bot_edits": 417,
+   "human_edits": 628,
+   "bot_share": 0.399
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T07:00:00Z",
+   "edits_total": 6305,
+   "bot_edits": 3114,
+   "human_edits": 3191,
+   "bot_share": 0.4939
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T07:00:00Z",
+   "edits_total": 322,
+   "bot_edits": 75,
+   "human_edits": 247,
+   "bot_share": 0.2329
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T07:00:00Z",
+   "edits_total": 732,
+   "bot_edits": 264,
+   "human_edits": 468,
+   "bot_share": 0.3607
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T07:00:00Z",
+   "edits_total": 542,
+   "bot_edits": 47,
+   "human_edits": 495,
+   "bot_share": 0.0867
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T08:00:00Z",
+   "edits_total": 952,
+   "bot_edits": 169,
+   "human_edits": 783,
+   "bot_share": 0.1775
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T08:00:00Z",
+   "edits_total": 7931,
+   "bot_edits": 4311,
+   "human_edits": 3620,
+   "bot_share": 0.5436
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T08:00:00Z",
+   "edits_total": 454,
+   "bot_edits": 156,
+   "human_edits": 298,
+   "bot_share": 0.3436
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T08:00:00Z",
+   "edits_total": 1114,
+   "bot_edits": 507,
+   "human_edits": 607,
+   "bot_share": 0.4551
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T08:00:00Z",
+   "edits_total": 662,
+   "bot_edits": 144,
+   "human_edits": 518,
+   "bot_share": 0.2175
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T09:00:00Z",
+   "edits_total": 938,
+   "bot_edits": 112,
+   "human_edits": 826,
+   "bot_share": 0.1194
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T09:00:00Z",
+   "edits_total": 3924,
+   "bot_edits": 438,
+   "human_edits": 3486,
+   "bot_share": 0.1116
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T09:00:00Z",
+   "edits_total": 324,
+   "bot_edits": 22,
+   "human_edits": 302,
+   "bot_share": 0.0679
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T09:00:00Z",
+   "edits_total": 1182,
+   "bot_edits": 302,
+   "human_edits": 880,
+   "bot_share": 0.2555
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T09:00:00Z",
+   "edits_total": 520,
+   "bot_edits": 46,
+   "human_edits": 474,
+   "bot_share": 0.0885
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T10:00:00Z",
+   "edits_total": 1016,
+   "bot_edits": 160,
+   "human_edits": 856,
+   "bot_share": 0.1575
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T10:00:00Z",
+   "edits_total": 3801,
+   "bot_edits": 451,
+   "human_edits": 3350,
+   "bot_share": 0.1187
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T10:00:00Z",
+   "edits_total": 516,
+   "bot_edits": 44,
+   "human_edits": 472,
+   "bot_share": 0.0853
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T10:00:00Z",
+   "edits_total": 1257,
+   "bot_edits": 558,
+   "human_edits": 699,
+   "bot_share": 0.4439
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T10:00:00Z",
+   "edits_total": 504,
+   "bot_edits": 16,
+   "human_edits": 488,
+   "bot_share": 0.0317
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T11:00:00Z",
+   "edits_total": 936,
+   "bot_edits": 102,
+   "human_edits": 834,
+   "bot_share": 0.109
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T11:00:00Z",
+   "edits_total": 3684,
+   "bot_edits": 286,
+   "human_edits": 3398,
+   "bot_share": 0.0776
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T11:00:00Z",
+   "edits_total": 436,
+   "bot_edits": 34,
+   "human_edits": 402,
+   "bot_share": 0.078
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T11:00:00Z",
+   "edits_total": 1197,
+   "bot_edits": 359,
+   "human_edits": 838,
+   "bot_share": 0.2999
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T11:00:00Z",
+   "edits_total": 609,
+   "bot_edits": 5,
+   "human_edits": 604,
+   "bot_share": 0.0082
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T12:00:00Z",
+   "edits_total": 1060,
+   "bot_edits": 82,
+   "human_edits": 978,
+   "bot_share": 0.0774
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T12:00:00Z",
+   "edits_total": 4234,
+   "bot_edits": 303,
+   "human_edits": 3931,
+   "bot_share": 0.0716
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T12:00:00Z",
+   "edits_total": 486,
+   "bot_edits": 30,
+   "human_edits": 456,
+   "bot_share": 0.0617
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T12:00:00Z",
+   "edits_total": 1486,
+   "bot_edits": 390,
+   "human_edits": 1096,
+   "bot_share": 0.2624
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T12:00:00Z",
+   "edits_total": 676,
+   "bot_edits": 10,
+   "human_edits": 666,
+   "bot_share": 0.0148
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T13:00:00Z",
+   "edits_total": 894,
+   "bot_edits": 56,
+   "human_edits": 838,
+   "bot_share": 0.0626
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T13:00:00Z",
+   "edits_total": 5280,
+   "bot_edits": 446,
+   "human_edits": 4834,
+   "bot_share": 0.0845
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T13:00:00Z",
+   "edits_total": 478,
+   "bot_edits": 28,
+   "human_edits": 450,
+   "bot_share": 0.0586
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T13:00:00Z",
+   "edits_total": 1310,
+   "bot_edits": 187,
+   "human_edits": 1123,
+   "bot_share": 0.1427
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T13:00:00Z",
+   "edits_total": 834,
+   "bot_edits": 5,
+   "human_edits": 829,
+   "bot_share": 0.006
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T14:00:00Z",
+   "edits_total": 814,
+   "bot_edits": 183,
+   "human_edits": 631,
+   "bot_share": 0.2248
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T14:00:00Z",
+   "edits_total": 4808,
+   "bot_edits": 305,
+   "human_edits": 4503,
+   "bot_share": 0.0634
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T14:00:00Z",
+   "edits_total": 488,
+   "bot_edits": 29,
+   "human_edits": 459,
+   "bot_share": 0.0594
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T14:00:00Z",
+   "edits_total": 1301,
+   "bot_edits": 182,
+   "human_edits": 1119,
+   "bot_share": 0.1399
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T14:00:00Z",
+   "edits_total": 700,
+   "bot_edits": 11,
+   "human_edits": 689,
+   "bot_share": 0.0157
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T15:00:00Z",
+   "edits_total": 711,
+   "bot_edits": 56,
+   "human_edits": 655,
+   "bot_share": 0.0788
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T15:00:00Z",
+   "edits_total": 4945,
+   "bot_edits": 432,
+   "human_edits": 4513,
+   "bot_share": 0.0874
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T15:00:00Z",
+   "edits_total": 706,
+   "bot_edits": 45,
+   "human_edits": 661,
+   "bot_share": 0.0637
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T15:00:00Z",
+   "edits_total": 1483,
+   "bot_edits": 258,
+   "human_edits": 1225,
+   "bot_share": 0.174
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T15:00:00Z",
+   "edits_total": 563,
+   "bot_edits": 28,
+   "human_edits": 535,
+   "bot_share": 0.0497
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T16:00:00Z",
+   "edits_total": 1154,
+   "bot_edits": 81,
+   "human_edits": 1073,
+   "bot_share": 0.0702
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T16:00:00Z",
+   "edits_total": 5905,
+   "bot_edits": 699,
+   "human_edits": 5206,
+   "bot_share": 0.1184
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T16:00:00Z",
+   "edits_total": 575,
+   "bot_edits": 27,
+   "human_edits": 548,
+   "bot_share": 0.047
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T16:00:00Z",
+   "edits_total": 1602,
+   "bot_edits": 448,
+   "human_edits": 1154,
+   "bot_share": 0.2797
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T16:00:00Z",
+   "edits_total": 448,
+   "bot_edits": 58,
+   "human_edits": 390,
+   "bot_share": 0.1295
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T17:00:00Z",
+   "edits_total": 728,
+   "bot_edits": 58,
+   "human_edits": 670,
+   "bot_share": 0.0797
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T17:00:00Z",
+   "edits_total": 6116,
+   "bot_edits": 562,
+   "human_edits": 5554,
+   "bot_share": 0.0919
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T17:00:00Z",
+   "edits_total": 571,
+   "bot_edits": 33,
+   "human_edits": 538,
+   "bot_share": 0.0578
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T17:00:00Z",
+   "edits_total": 1747,
+   "bot_edits": 375,
+   "human_edits": 1372,
+   "bot_share": 0.2147
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T17:00:00Z",
+   "edits_total": 317,
+   "bot_edits": 57,
+   "human_edits": 260,
+   "bot_share": 0.1798
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T18:00:00Z",
+   "edits_total": 989,
+   "bot_edits": 71,
+   "human_edits": 918,
+   "bot_share": 0.0718
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T18:00:00Z",
+   "edits_total": 5805,
+   "bot_edits": 634,
+   "human_edits": 5171,
+   "bot_share": 0.1092
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T18:00:00Z",
+   "edits_total": 548,
+   "bot_edits": 19,
+   "human_edits": 529,
+   "bot_share": 0.0347
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T18:00:00Z",
+   "edits_total": 1119,
+   "bot_edits": 346,
+   "human_edits": 773,
+   "bot_share": 0.3092
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T18:00:00Z",
+   "edits_total": 271,
+   "bot_edits": 26,
+   "human_edits": 245,
+   "bot_share": 0.0959
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T19:00:00Z",
+   "edits_total": 624,
+   "bot_edits": 38,
+   "human_edits": 586,
+   "bot_share": 0.0609
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T19:00:00Z",
+   "edits_total": 5676,
+   "bot_edits": 920,
+   "human_edits": 4756,
+   "bot_share": 0.1621
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T19:00:00Z",
+   "edits_total": 636,
+   "bot_edits": 29,
+   "human_edits": 607,
+   "bot_share": 0.0456
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T19:00:00Z",
+   "edits_total": 949,
+   "bot_edits": 337,
+   "human_edits": 612,
+   "bot_share": 0.3551
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T19:00:00Z",
+   "edits_total": 191,
+   "bot_edits": 3,
+   "human_edits": 188,
+   "bot_share": 0.0157
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T20:00:00Z",
+   "edits_total": 517,
+   "bot_edits": 24,
+   "human_edits": 493,
+   "bot_share": 0.0464
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T20:00:00Z",
+   "edits_total": 5864,
+   "bot_edits": 786,
+   "human_edits": 5078,
+   "bot_share": 0.134
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T20:00:00Z",
+   "edits_total": 462,
+   "bot_edits": 37,
+   "human_edits": 425,
+   "bot_share": 0.0801
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T20:00:00Z",
+   "edits_total": 769,
+   "bot_edits": 190,
+   "human_edits": 579,
+   "bot_share": 0.2471
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T20:00:00Z",
+   "edits_total": 131,
+   "bot_edits": 2,
+   "human_edits": 129,
+   "bot_share": 0.0153
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T21:00:00Z",
+   "edits_total": 500,
+   "bot_edits": 44,
+   "human_edits": 456,
+   "bot_share": 0.088
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T21:00:00Z",
+   "edits_total": 5816,
+   "bot_edits": 474,
+   "human_edits": 5342,
+   "bot_share": 0.0815
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T21:00:00Z",
+   "edits_total": 878,
+   "bot_edits": 184,
+   "human_edits": 694,
+   "bot_share": 0.2096
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T21:00:00Z",
+   "edits_total": 1026,
+   "bot_edits": 270,
+   "human_edits": 756,
+   "bot_share": 0.2632
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T21:00:00Z",
+   "edits_total": 167,
+   "bot_edits": 13,
+   "human_edits": 154,
+   "bot_share": 0.0778
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T22:00:00Z",
+   "edits_total": 1262,
+   "bot_edits": 60,
+   "human_edits": 1202,
+   "bot_share": 0.0475
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T22:00:00Z",
+   "edits_total": 5060,
+   "bot_edits": 531,
+   "human_edits": 4529,
+   "bot_share": 0.1049
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T22:00:00Z",
+   "edits_total": 559,
+   "bot_edits": 54,
+   "human_edits": 505,
+   "bot_share": 0.0966
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T22:00:00Z",
+   "edits_total": 1229,
+   "bot_edits": 549,
+   "human_edits": 680,
+   "bot_share": 0.4467
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T22:00:00Z",
+   "edits_total": 295,
+   "bot_edits": 18,
+   "human_edits": 277,
+   "bot_share": 0.061
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-24T23:00:00Z",
+   "edits_total": 532,
+   "bot_edits": 92,
+   "human_edits": 440,
+   "bot_share": 0.1729
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-24T23:00:00Z",
+   "edits_total": 7141,
+   "bot_edits": 372,
+   "human_edits": 6769,
+   "bot_share": 0.0521
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-24T23:00:00Z",
+   "edits_total": 418,
+   "bot_edits": 23,
+   "human_edits": 395,
+   "bot_share": 0.055
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-24T23:00:00Z",
+   "edits_total": 990,
+   "bot_edits": 465,
+   "human_edits": 525,
+   "bot_share": 0.4697
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-24T23:00:00Z",
+   "edits_total": 324,
+   "bot_edits": 53,
+   "human_edits": 271,
+   "bot_share": 0.1636
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T00:00:00Z",
+   "edits_total": 355,
+   "bot_edits": 34,
+   "human_edits": 321,
+   "bot_share": 0.0958
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T00:00:00Z",
+   "edits_total": 6924,
+   "bot_edits": 1307,
+   "human_edits": 5617,
+   "bot_share": 0.1888
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T00:00:00Z",
+   "edits_total": 425,
+   "bot_edits": 78,
+   "human_edits": 347,
+   "bot_share": 0.1835
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T00:00:00Z",
+   "edits_total": 843,
+   "bot_edits": 415,
+   "human_edits": 428,
+   "bot_share": 0.4923
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T00:00:00Z",
+   "edits_total": 463,
+   "bot_edits": 70,
+   "human_edits": 393,
+   "bot_share": 0.1512
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T01:00:00Z",
+   "edits_total": 557,
+   "bot_edits": 49,
+   "human_edits": 508,
+   "bot_share": 0.088
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T01:00:00Z",
+   "edits_total": 7530,
+   "bot_edits": 1034,
+   "human_edits": 6496,
+   "bot_share": 0.1373
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T01:00:00Z",
+   "edits_total": 389,
+   "bot_edits": 41,
+   "human_edits": 348,
+   "bot_share": 0.1054
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T01:00:00Z",
+   "edits_total": 712,
+   "bot_edits": 380,
+   "human_edits": 332,
+   "bot_share": 0.5337
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T01:00:00Z",
+   "edits_total": 444,
+   "bot_edits": 57,
+   "human_edits": 387,
+   "bot_share": 0.1284
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T02:00:00Z",
+   "edits_total": 689,
+   "bot_edits": 142,
+   "human_edits": 547,
+   "bot_share": 0.2061
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T02:00:00Z",
+   "edits_total": 7338,
+   "bot_edits": 1124,
+   "human_edits": 6214,
+   "bot_share": 0.1532
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T02:00:00Z",
+   "edits_total": 355,
+   "bot_edits": 101,
+   "human_edits": 254,
+   "bot_share": 0.2845
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T02:00:00Z",
+   "edits_total": 681,
+   "bot_edits": 446,
+   "human_edits": 235,
+   "bot_share": 0.6549
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T02:00:00Z",
+   "edits_total": 450,
+   "bot_edits": 20,
+   "human_edits": 430,
+   "bot_share": 0.0444
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T03:00:00Z",
+   "edits_total": 482,
+   "bot_edits": 412,
+   "human_edits": 70,
+   "bot_share": 0.8548
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T03:00:00Z",
+   "edits_total": 7704,
+   "bot_edits": 1188,
+   "human_edits": 6516,
+   "bot_share": 0.1542
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T03:00:00Z",
+   "edits_total": 445,
+   "bot_edits": 219,
+   "human_edits": 226,
+   "bot_share": 0.4921
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T03:00:00Z",
+   "edits_total": 759,
+   "bot_edits": 503,
+   "human_edits": 256,
+   "bot_share": 0.6627
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T03:00:00Z",
+   "edits_total": 574,
+   "bot_edits": 47,
+   "human_edits": 527,
+   "bot_share": 0.0819
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T04:00:00Z",
+   "edits_total": 290,
+   "bot_edits": 224,
+   "human_edits": 66,
+   "bot_share": 0.7724
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T04:00:00Z",
+   "edits_total": 5203,
+   "bot_edits": 1166,
+   "human_edits": 4037,
+   "bot_share": 0.2241
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T04:00:00Z",
+   "edits_total": 223,
+   "bot_edits": 46,
+   "human_edits": 177,
+   "bot_share": 0.2063
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T04:00:00Z",
+   "edits_total": 764,
+   "bot_edits": 662,
+   "human_edits": 102,
+   "bot_share": 0.8665
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T04:00:00Z",
+   "edits_total": 503,
+   "bot_edits": 32,
+   "human_edits": 471,
+   "bot_share": 0.0636
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T05:00:00Z",
+   "edits_total": 372,
+   "bot_edits": 170,
+   "human_edits": 202,
+   "bot_share": 0.457
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T05:00:00Z",
+   "edits_total": 3656,
+   "bot_edits": 608,
+   "human_edits": 3048,
+   "bot_share": 0.1663
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T05:00:00Z",
+   "edits_total": 256,
+   "bot_edits": 43,
+   "human_edits": 213,
+   "bot_share": 0.168
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T05:00:00Z",
+   "edits_total": 851,
+   "bot_edits": 678,
+   "human_edits": 173,
+   "bot_share": 0.7967
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T05:00:00Z",
+   "edits_total": 580,
+   "bot_edits": 105,
+   "human_edits": 475,
+   "bot_share": 0.181
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T06:00:00Z",
+   "edits_total": 497,
+   "bot_edits": 219,
+   "human_edits": 278,
+   "bot_share": 0.4406
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T06:00:00Z",
+   "edits_total": 3767,
+   "bot_edits": 868,
+   "human_edits": 2899,
+   "bot_share": 0.2304
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T06:00:00Z",
+   "edits_total": 221,
+   "bot_edits": 37,
+   "human_edits": 184,
+   "bot_share": 0.1674
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T06:00:00Z",
+   "edits_total": 466,
+   "bot_edits": 302,
+   "human_edits": 164,
+   "bot_share": 0.6481
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T06:00:00Z",
+   "edits_total": 615,
+   "bot_edits": 99,
+   "human_edits": 516,
+   "bot_share": 0.161
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T07:00:00Z",
+   "edits_total": 853,
+   "bot_edits": 282,
+   "human_edits": 571,
+   "bot_share": 0.3306
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T07:00:00Z",
+   "edits_total": 3582,
+   "bot_edits": 853,
+   "human_edits": 2729,
+   "bot_share": 0.2381
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T07:00:00Z",
+   "edits_total": 574,
+   "bot_edits": 281,
+   "human_edits": 293,
+   "bot_share": 0.4895
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T07:00:00Z",
+   "edits_total": 547,
+   "bot_edits": 301,
+   "human_edits": 246,
+   "bot_share": 0.5503
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T07:00:00Z",
+   "edits_total": 678,
+   "bot_edits": 49,
+   "human_edits": 629,
+   "bot_share": 0.0723
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T08:00:00Z",
+   "edits_total": 859,
+   "bot_edits": 165,
+   "human_edits": 694,
+   "bot_share": 0.1921
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T08:00:00Z",
+   "edits_total": 5024,
+   "bot_edits": 1400,
+   "human_edits": 3624,
+   "bot_share": 0.2787
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T08:00:00Z",
+   "edits_total": 285,
+   "bot_edits": 29,
+   "human_edits": 256,
+   "bot_share": 0.1018
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T08:00:00Z",
+   "edits_total": 1134,
+   "bot_edits": 429,
+   "human_edits": 705,
+   "bot_share": 0.3783
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T08:00:00Z",
+   "edits_total": 751,
+   "bot_edits": 71,
+   "human_edits": 680,
+   "bot_share": 0.0945
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T09:00:00Z",
+   "edits_total": 1041,
+   "bot_edits": 96,
+   "human_edits": 945,
+   "bot_share": 0.0922
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T09:00:00Z",
+   "edits_total": 4061,
+   "bot_edits": 444,
+   "human_edits": 3617,
+   "bot_share": 0.1093
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T09:00:00Z",
+   "edits_total": 423,
+   "bot_edits": 132,
+   "human_edits": 291,
+   "bot_share": 0.3121
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T09:00:00Z",
+   "edits_total": 1422,
+   "bot_edits": 776,
+   "human_edits": 646,
+   "bot_share": 0.5457
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T09:00:00Z",
+   "edits_total": 625,
+   "bot_edits": 17,
+   "human_edits": 608,
+   "bot_share": 0.0272
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T10:00:00Z",
+   "edits_total": 1124,
+   "bot_edits": 205,
+   "human_edits": 919,
+   "bot_share": 0.1824
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T10:00:00Z",
+   "edits_total": 4142,
+   "bot_edits": 388,
+   "human_edits": 3754,
+   "bot_share": 0.0937
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T10:00:00Z",
+   "edits_total": 572,
+   "bot_edits": 235,
+   "human_edits": 337,
+   "bot_share": 0.4108
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T10:00:00Z",
+   "edits_total": 1301,
+   "bot_edits": 577,
+   "human_edits": 724,
+   "bot_share": 0.4435
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T10:00:00Z",
+   "edits_total": 632,
+   "bot_edits": 14,
+   "human_edits": 618,
+   "bot_share": 0.0222
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T11:00:00Z",
+   "edits_total": 1373,
+   "bot_edits": 247,
+   "human_edits": 1126,
+   "bot_share": 0.1799
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T11:00:00Z",
+   "edits_total": 4099,
+   "bot_edits": 256,
+   "human_edits": 3843,
+   "bot_share": 0.0625
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T11:00:00Z",
+   "edits_total": 601,
+   "bot_edits": 209,
+   "human_edits": 392,
+   "bot_share": 0.3478
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T11:00:00Z",
+   "edits_total": 1198,
+   "bot_edits": 371,
+   "human_edits": 827,
+   "bot_share": 0.3097
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T11:00:00Z",
+   "edits_total": 725,
+   "bot_edits": 37,
+   "human_edits": 688,
+   "bot_share": 0.051
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T12:00:00Z",
+   "edits_total": 1029,
+   "bot_edits": 101,
+   "human_edits": 928,
+   "bot_share": 0.0982
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T12:00:00Z",
+   "edits_total": 3596,
+   "bot_edits": 322,
+   "human_edits": 3274,
+   "bot_share": 0.0895
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T12:00:00Z",
+   "edits_total": 548,
+   "bot_edits": 37,
+   "human_edits": 511,
+   "bot_share": 0.0675
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T12:00:00Z",
+   "edits_total": 754,
+   "bot_edits": 294,
+   "human_edits": 460,
+   "bot_share": 0.3899
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T12:00:00Z",
+   "edits_total": 719,
+   "bot_edits": 111,
+   "human_edits": 608,
+   "bot_share": 0.1544
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T13:00:00Z",
+   "edits_total": 1170,
+   "bot_edits": 53,
+   "human_edits": 1117,
+   "bot_share": 0.0453
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T13:00:00Z",
+   "edits_total": 3587,
+   "bot_edits": 406,
+   "human_edits": 3181,
+   "bot_share": 0.1132
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T13:00:00Z",
+   "edits_total": 331,
+   "bot_edits": 9,
+   "human_edits": 322,
+   "bot_share": 0.0272
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T13:00:00Z",
+   "edits_total": 917,
+   "bot_edits": 163,
+   "human_edits": 754,
+   "bot_share": 0.1778
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T13:00:00Z",
+   "edits_total": 599,
+   "bot_edits": 17,
+   "human_edits": 582,
+   "bot_share": 0.0284
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T14:00:00Z",
+   "edits_total": 1031,
+   "bot_edits": 93,
+   "human_edits": 938,
+   "bot_share": 0.0902
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T14:00:00Z",
+   "edits_total": 4243,
+   "bot_edits": 393,
+   "human_edits": 3850,
+   "bot_share": 0.0926
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T14:00:00Z",
+   "edits_total": 457,
+   "bot_edits": 32,
+   "human_edits": 425,
+   "bot_share": 0.07
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T14:00:00Z",
+   "edits_total": 1032,
+   "bot_edits": 169,
+   "human_edits": 863,
+   "bot_share": 0.1638
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T14:00:00Z",
+   "edits_total": 488,
+   "bot_edits": 5,
+   "human_edits": 483,
+   "bot_share": 0.0102
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T15:00:00Z",
+   "edits_total": 792,
+   "bot_edits": 54,
+   "human_edits": 738,
+   "bot_share": 0.0682
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T15:00:00Z",
+   "edits_total": 4719,
+   "bot_edits": 441,
+   "human_edits": 4278,
+   "bot_share": 0.0935
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T15:00:00Z",
+   "edits_total": 793,
+   "bot_edits": 47,
+   "human_edits": 746,
+   "bot_share": 0.0593
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T15:00:00Z",
+   "edits_total": 1407,
+   "bot_edits": 294,
+   "human_edits": 1113,
+   "bot_share": 0.209
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T15:00:00Z",
+   "edits_total": 383,
+   "bot_edits": 3,
+   "human_edits": 380,
+   "bot_share": 0.0078
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T16:00:00Z",
+   "edits_total": 838,
+   "bot_edits": 42,
+   "human_edits": 796,
+   "bot_share": 0.0501
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T16:00:00Z",
+   "edits_total": 4627,
+   "bot_edits": 384,
+   "human_edits": 4243,
+   "bot_share": 0.083
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T16:00:00Z",
+   "edits_total": 562,
+   "bot_edits": 39,
+   "human_edits": 523,
+   "bot_share": 0.0694
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T16:00:00Z",
+   "edits_total": 1461,
+   "bot_edits": 470,
+   "human_edits": 991,
+   "bot_share": 0.3217
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T16:00:00Z",
+   "edits_total": 358,
+   "bot_edits": 55,
+   "human_edits": 303,
+   "bot_share": 0.1536
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T17:00:00Z",
+   "edits_total": 993,
+   "bot_edits": 72,
+   "human_edits": 921,
+   "bot_share": 0.0725
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T17:00:00Z",
+   "edits_total": 4660,
+   "bot_edits": 528,
+   "human_edits": 4132,
+   "bot_share": 0.1133
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T17:00:00Z",
+   "edits_total": 513,
+   "bot_edits": 38,
+   "human_edits": 475,
+   "bot_share": 0.0741
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T17:00:00Z",
+   "edits_total": 1343,
+   "bot_edits": 393,
+   "human_edits": 950,
+   "bot_share": 0.2926
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T17:00:00Z",
+   "edits_total": 302,
+   "bot_edits": 86,
+   "human_edits": 216,
+   "bot_share": 0.2848
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T18:00:00Z",
+   "edits_total": 1125,
+   "bot_edits": 76,
+   "human_edits": 1049,
+   "bot_share": 0.0676
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T18:00:00Z",
+   "edits_total": 4746,
+   "bot_edits": 636,
+   "human_edits": 4110,
+   "bot_share": 0.134
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T18:00:00Z",
+   "edits_total": 517,
+   "bot_edits": 38,
+   "human_edits": 479,
+   "bot_share": 0.0735
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T18:00:00Z",
+   "edits_total": 1381,
+   "bot_edits": 352,
+   "human_edits": 1029,
+   "bot_share": 0.2549
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T18:00:00Z",
+   "edits_total": 184,
+   "bot_edits": 65,
+   "human_edits": 119,
+   "bot_share": 0.3533
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T19:00:00Z",
+   "edits_total": 1253,
+   "bot_edits": 55,
+   "human_edits": 1198,
+   "bot_share": 0.0439
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T19:00:00Z",
+   "edits_total": 5924,
+   "bot_edits": 1609,
+   "human_edits": 4315,
+   "bot_share": 0.2716
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T19:00:00Z",
+   "edits_total": 604,
+   "bot_edits": 117,
+   "human_edits": 487,
+   "bot_share": 0.1937
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T19:00:00Z",
+   "edits_total": 1360,
+   "bot_edits": 302,
+   "human_edits": 1058,
+   "bot_share": 0.2221
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T19:00:00Z",
+   "edits_total": 197,
+   "bot_edits": 37,
+   "human_edits": 160,
+   "bot_share": 0.1878
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T20:00:00Z",
+   "edits_total": 965,
+   "bot_edits": 40,
+   "human_edits": 925,
+   "bot_share": 0.0415
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T20:00:00Z",
+   "edits_total": 5990,
+   "bot_edits": 1209,
+   "human_edits": 4781,
+   "bot_share": 0.2018
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T20:00:00Z",
+   "edits_total": 493,
+   "bot_edits": 47,
+   "human_edits": 446,
+   "bot_share": 0.0953
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T20:00:00Z",
+   "edits_total": 1113,
+   "bot_edits": 261,
+   "human_edits": 852,
+   "bot_share": 0.2345
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T20:00:00Z",
+   "edits_total": 352,
+   "bot_edits": 184,
+   "human_edits": 168,
+   "bot_share": 0.5227
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T21:00:00Z",
+   "edits_total": 1053,
+   "bot_edits": 42,
+   "human_edits": 1011,
+   "bot_share": 0.0399
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T21:00:00Z",
+   "edits_total": 5136,
+   "bot_edits": 743,
+   "human_edits": 4393,
+   "bot_share": 0.1447
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T21:00:00Z",
+   "edits_total": 564,
+   "bot_edits": 60,
+   "human_edits": 504,
+   "bot_share": 0.1064
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T21:00:00Z",
+   "edits_total": 932,
+   "bot_edits": 306,
+   "human_edits": 626,
+   "bot_share": 0.3283
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T21:00:00Z",
+   "edits_total": 407,
+   "bot_edits": 186,
+   "human_edits": 221,
+   "bot_share": 0.457
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T22:00:00Z",
+   "edits_total": 862,
+   "bot_edits": 78,
+   "human_edits": 784,
+   "bot_share": 0.0905
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T22:00:00Z",
+   "edits_total": 5139,
+   "bot_edits": 700,
+   "human_edits": 4439,
+   "bot_share": 0.1362
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T22:00:00Z",
+   "edits_total": 585,
+   "bot_edits": 67,
+   "human_edits": 518,
+   "bot_share": 0.1145
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T22:00:00Z",
+   "edits_total": 1230,
+   "bot_edits": 477,
+   "human_edits": 753,
+   "bot_share": 0.3878
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T22:00:00Z",
+   "edits_total": 337,
+   "bot_edits": 106,
+   "human_edits": 231,
+   "bot_share": 0.3145
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-25T23:00:00Z",
+   "edits_total": 693,
+   "bot_edits": 79,
+   "human_edits": 614,
+   "bot_share": 0.114
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-25T23:00:00Z",
+   "edits_total": 4363,
+   "bot_edits": 414,
+   "human_edits": 3949,
+   "bot_share": 0.0949
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-25T23:00:00Z",
+   "edits_total": 547,
+   "bot_edits": 59,
+   "human_edits": 488,
+   "bot_share": 0.1079
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-25T23:00:00Z",
+   "edits_total": 1236,
+   "bot_edits": 504,
+   "human_edits": 732,
+   "bot_share": 0.4078
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-25T23:00:00Z",
+   "edits_total": 637,
+   "bot_edits": 218,
+   "human_edits": 419,
+   "bot_share": 0.3422
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T00:00:00Z",
+   "edits_total": 392,
+   "bot_edits": 42,
+   "human_edits": 350,
+   "bot_share": 0.1071
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T00:00:00Z",
+   "edits_total": 5261,
+   "bot_edits": 1028,
+   "human_edits": 4233,
+   "bot_share": 0.1954
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T00:00:00Z",
+   "edits_total": 561,
+   "bot_edits": 67,
+   "human_edits": 494,
+   "bot_share": 0.1194
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T00:00:00Z",
+   "edits_total": 984,
+   "bot_edits": 395,
+   "human_edits": 589,
+   "bot_share": 0.4014
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T00:00:00Z",
+   "edits_total": 588,
+   "bot_edits": 215,
+   "human_edits": 373,
+   "bot_share": 0.3656
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T01:00:00Z",
+   "edits_total": 509,
+   "bot_edits": 35,
+   "human_edits": 474,
+   "bot_share": 0.0688
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T01:00:00Z",
+   "edits_total": 5079,
+   "bot_edits": 1003,
+   "human_edits": 4076,
+   "bot_share": 0.1975
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T01:00:00Z",
+   "edits_total": 559,
+   "bot_edits": 24,
+   "human_edits": 535,
+   "bot_share": 0.0429
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T01:00:00Z",
+   "edits_total": 690,
+   "bot_edits": 386,
+   "human_edits": 304,
+   "bot_share": 0.5594
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T01:00:00Z",
+   "edits_total": 639,
+   "bot_edits": 128,
+   "human_edits": 511,
+   "bot_share": 0.2003
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T02:00:00Z",
+   "edits_total": 389,
+   "bot_edits": 109,
+   "human_edits": 280,
+   "bot_share": 0.2802
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T02:00:00Z",
+   "edits_total": 5050,
+   "bot_edits": 1075,
+   "human_edits": 3975,
+   "bot_share": 0.2129
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T02:00:00Z",
+   "edits_total": 380,
+   "bot_edits": 37,
+   "human_edits": 343,
+   "bot_share": 0.0974
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T02:00:00Z",
+   "edits_total": 861,
+   "bot_edits": 437,
+   "human_edits": 424,
+   "bot_share": 0.5075
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T02:00:00Z",
+   "edits_total": 660,
+   "bot_edits": 146,
+   "human_edits": 514,
+   "bot_share": 0.2212
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T03:00:00Z",
+   "edits_total": 458,
+   "bot_edits": 345,
+   "human_edits": 113,
+   "bot_share": 0.7533
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T03:00:00Z",
+   "edits_total": 4630,
+   "bot_edits": 1044,
+   "human_edits": 3586,
+   "bot_share": 0.2255
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T03:00:00Z",
+   "edits_total": 376,
+   "bot_edits": 44,
+   "human_edits": 332,
+   "bot_share": 0.117
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T03:00:00Z",
+   "edits_total": 658,
+   "bot_edits": 271,
+   "human_edits": 387,
+   "bot_share": 0.4119
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T03:00:00Z",
+   "edits_total": 679,
+   "bot_edits": 53,
+   "human_edits": 626,
+   "bot_share": 0.0781
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T04:00:00Z",
+   "edits_total": 446,
+   "bot_edits": 337,
+   "human_edits": 109,
+   "bot_share": 0.7556
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T04:00:00Z",
+   "edits_total": 4746,
+   "bot_edits": 1551,
+   "human_edits": 3195,
+   "bot_share": 0.3268
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T04:00:00Z",
+   "edits_total": 401,
+   "bot_edits": 40,
+   "human_edits": 361,
+   "bot_share": 0.0998
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T04:00:00Z",
+   "edits_total": 631,
+   "bot_edits": 378,
+   "human_edits": 253,
+   "bot_share": 0.599
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T04:00:00Z",
+   "edits_total": 530,
+   "bot_edits": 54,
+   "human_edits": 476,
+   "bot_share": 0.1019
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T05:00:00Z",
+   "edits_total": 482,
+   "bot_edits": 255,
+   "human_edits": 227,
+   "bot_share": 0.529
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T05:00:00Z",
+   "edits_total": 5796,
+   "bot_edits": 2351,
+   "human_edits": 3445,
+   "bot_share": 0.4056
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T05:00:00Z",
+   "edits_total": 352,
+   "bot_edits": 38,
+   "human_edits": 314,
+   "bot_share": 0.108
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T05:00:00Z",
+   "edits_total": 636,
+   "bot_edits": 455,
+   "human_edits": 181,
+   "bot_share": 0.7154
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T05:00:00Z",
+   "edits_total": 581,
+   "bot_edits": 62,
+   "human_edits": 519,
+   "bot_share": 0.1067
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T06:00:00Z",
+   "edits_total": 641,
+   "bot_edits": 307,
+   "human_edits": 334,
+   "bot_share": 0.4789
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T06:00:00Z",
+   "edits_total": 3577,
+   "bot_edits": 350,
+   "human_edits": 3227,
+   "bot_share": 0.0978
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T06:00:00Z",
+   "edits_total": 323,
+   "bot_edits": 75,
+   "human_edits": 248,
+   "bot_share": 0.2322
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T06:00:00Z",
+   "edits_total": 494,
+   "bot_edits": 278,
+   "human_edits": 216,
+   "bot_share": 0.5628
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T06:00:00Z",
+   "edits_total": 777,
+   "bot_edits": 48,
+   "human_edits": 729,
+   "bot_share": 0.0618
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T07:00:00Z",
+   "edits_total": 890,
+   "bot_edits": 286,
+   "human_edits": 604,
+   "bot_share": 0.3213
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T07:00:00Z",
+   "edits_total": 5051,
+   "bot_edits": 881,
+   "human_edits": 4170,
+   "bot_share": 0.1744
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T07:00:00Z",
+   "edits_total": 261,
+   "bot_edits": 34,
+   "human_edits": 227,
+   "bot_share": 0.1303
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T07:00:00Z",
+   "edits_total": 672,
+   "bot_edits": 311,
+   "human_edits": 361,
+   "bot_share": 0.4628
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T07:00:00Z",
+   "edits_total": 710,
+   "bot_edits": 58,
+   "human_edits": 652,
+   "bot_share": 0.0817
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T08:00:00Z",
+   "edits_total": 1036,
+   "bot_edits": 177,
+   "human_edits": 859,
+   "bot_share": 0.1708
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T08:00:00Z",
+   "edits_total": 6342,
+   "bot_edits": 773,
+   "human_edits": 5569,
+   "bot_share": 0.1219
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T08:00:00Z",
+   "edits_total": 409,
+   "bot_edits": 34,
+   "human_edits": 375,
+   "bot_share": 0.0831
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T08:00:00Z",
+   "edits_total": 966,
+   "bot_edits": 439,
+   "human_edits": 527,
+   "bot_share": 0.4545
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T08:00:00Z",
+   "edits_total": 743,
+   "bot_edits": 34,
+   "human_edits": 709,
+   "bot_share": 0.0458
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T09:00:00Z",
+   "edits_total": 1141,
+   "bot_edits": 128,
+   "human_edits": 1013,
+   "bot_share": 0.1122
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T09:00:00Z",
+   "edits_total": 5160,
+   "bot_edits": 317,
+   "human_edits": 4843,
+   "bot_share": 0.0614
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T09:00:00Z",
+   "edits_total": 496,
+   "bot_edits": 43,
+   "human_edits": 453,
+   "bot_share": 0.0867
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T09:00:00Z",
+   "edits_total": 1043,
+   "bot_edits": 307,
+   "human_edits": 736,
+   "bot_share": 0.2943
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T09:00:00Z",
+   "edits_total": 634,
+   "bot_edits": 3,
+   "human_edits": 631,
+   "bot_share": 0.0047
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T10:00:00Z",
+   "edits_total": 1175,
+   "bot_edits": 169,
+   "human_edits": 1006,
+   "bot_share": 0.1438
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T10:00:00Z",
+   "edits_total": 4778,
+   "bot_edits": 513,
+   "human_edits": 4265,
+   "bot_share": 0.1074
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T10:00:00Z",
+   "edits_total": 439,
+   "bot_edits": 35,
+   "human_edits": 404,
+   "bot_share": 0.0797
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T10:00:00Z",
+   "edits_total": 1538,
+   "bot_edits": 520,
+   "human_edits": 1018,
+   "bot_share": 0.3381
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T10:00:00Z",
+   "edits_total": 642,
+   "bot_edits": 17,
+   "human_edits": 625,
+   "bot_share": 0.0265
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T11:00:00Z",
+   "edits_total": 1241,
+   "bot_edits": 82,
+   "human_edits": 1159,
+   "bot_share": 0.0661
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T11:00:00Z",
+   "edits_total": 5365,
+   "bot_edits": 435,
+   "human_edits": 4930,
+   "bot_share": 0.0811
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T11:00:00Z",
+   "edits_total": 392,
+   "bot_edits": 68,
+   "human_edits": 324,
+   "bot_share": 0.1735
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T11:00:00Z",
+   "edits_total": 1345,
+   "bot_edits": 342,
+   "human_edits": 1003,
+   "bot_share": 0.2543
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T11:00:00Z",
+   "edits_total": 788,
+   "bot_edits": 169,
+   "human_edits": 619,
+   "bot_share": 0.2145
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T12:00:00Z",
+   "edits_total": 1058,
+   "bot_edits": 96,
+   "human_edits": 962,
+   "bot_share": 0.0907
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T12:00:00Z",
+   "edits_total": 4241,
+   "bot_edits": 523,
+   "human_edits": 3718,
+   "bot_share": 0.1233
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T12:00:00Z",
+   "edits_total": 456,
+   "bot_edits": 62,
+   "human_edits": 394,
+   "bot_share": 0.136
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T12:00:00Z",
+   "edits_total": 1063,
+   "bot_edits": 253,
+   "human_edits": 810,
+   "bot_share": 0.238
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T12:00:00Z",
+   "edits_total": 751,
+   "bot_edits": 61,
+   "human_edits": 690,
+   "bot_share": 0.0812
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T13:00:00Z",
+   "edits_total": 1022,
+   "bot_edits": 41,
+   "human_edits": 981,
+   "bot_share": 0.0401
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T13:00:00Z",
+   "edits_total": 4526,
+   "bot_edits": 566,
+   "human_edits": 3960,
+   "bot_share": 0.1251
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T13:00:00Z",
+   "edits_total": 354,
+   "bot_edits": 55,
+   "human_edits": 299,
+   "bot_share": 0.1554
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T13:00:00Z",
+   "edits_total": 1375,
+   "bot_edits": 137,
+   "human_edits": 1238,
+   "bot_share": 0.0996
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T13:00:00Z",
+   "edits_total": 681,
+   "bot_edits": 55,
+   "human_edits": 626,
+   "bot_share": 0.0808
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T14:00:00Z",
+   "edits_total": 1010,
+   "bot_edits": 52,
+   "human_edits": 958,
+   "bot_share": 0.0515
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T14:00:00Z",
+   "edits_total": 5376,
+   "bot_edits": 479,
+   "human_edits": 4897,
+   "bot_share": 0.0891
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T14:00:00Z",
+   "edits_total": 451,
+   "bot_edits": 52,
+   "human_edits": 399,
+   "bot_share": 0.1153
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T14:00:00Z",
+   "edits_total": 1780,
+   "bot_edits": 168,
+   "human_edits": 1612,
+   "bot_share": 0.0944
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T14:00:00Z",
+   "edits_total": 608,
+   "bot_edits": 64,
+   "human_edits": 544,
+   "bot_share": 0.1053
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T15:00:00Z",
+   "edits_total": 946,
+   "bot_edits": 55,
+   "human_edits": 891,
+   "bot_share": 0.0581
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T15:00:00Z",
+   "edits_total": 4948,
+   "bot_edits": 498,
+   "human_edits": 4450,
+   "bot_share": 0.1006
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T15:00:00Z",
+   "edits_total": 505,
+   "bot_edits": 55,
+   "human_edits": 450,
+   "bot_share": 0.1089
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T15:00:00Z",
+   "edits_total": 1521,
+   "bot_edits": 276,
+   "human_edits": 1245,
+   "bot_share": 0.1815
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T15:00:00Z",
+   "edits_total": 560,
+   "bot_edits": 15,
+   "human_edits": 545,
+   "bot_share": 0.0268
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T16:00:00Z",
+   "edits_total": 1091,
+   "bot_edits": 56,
+   "human_edits": 1035,
+   "bot_share": 0.0513
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T16:00:00Z",
+   "edits_total": 5363,
+   "bot_edits": 428,
+   "human_edits": 4935,
+   "bot_share": 0.0798
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T16:00:00Z",
+   "edits_total": 560,
+   "bot_edits": 39,
+   "human_edits": 521,
+   "bot_share": 0.0696
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T16:00:00Z",
+   "edits_total": 1692,
+   "bot_edits": 407,
+   "human_edits": 1285,
+   "bot_share": 0.2405
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T16:00:00Z",
+   "edits_total": 358,
+   "bot_edits": 44,
+   "human_edits": 314,
+   "bot_share": 0.1229
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T17:00:00Z",
+   "edits_total": 1082,
+   "bot_edits": 66,
+   "human_edits": 1016,
+   "bot_share": 0.061
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T17:00:00Z",
+   "edits_total": 5652,
+   "bot_edits": 521,
+   "human_edits": 5131,
+   "bot_share": 0.0922
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T17:00:00Z",
+   "edits_total": 713,
+   "bot_edits": 32,
+   "human_edits": 681,
+   "bot_share": 0.0449
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T17:00:00Z",
+   "edits_total": 2001,
+   "bot_edits": 407,
+   "human_edits": 1594,
+   "bot_share": 0.2034
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T17:00:00Z",
+   "edits_total": 266,
+   "bot_edits": 94,
+   "human_edits": 172,
+   "bot_share": 0.3534
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T18:00:00Z",
+   "edits_total": 1104,
+   "bot_edits": 98,
+   "human_edits": 1006,
+   "bot_share": 0.0888
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T18:00:00Z",
+   "edits_total": 6384,
+   "bot_edits": 752,
+   "human_edits": 5632,
+   "bot_share": 0.1178
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T18:00:00Z",
+   "edits_total": 704,
+   "bot_edits": 42,
+   "human_edits": 662,
+   "bot_share": 0.0597
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T18:00:00Z",
+   "edits_total": 1685,
+   "bot_edits": 404,
+   "human_edits": 1281,
+   "bot_share": 0.2398
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T18:00:00Z",
+   "edits_total": 345,
+   "bot_edits": 59,
+   "human_edits": 286,
+   "bot_share": 0.171
+  },
+  {
+   "wiki": "dewiki",
+   "hour_ts": "2026-12-26T19:00:00Z",
+   "edits_total": 541,
+   "bot_edits": 42,
+   "human_edits": 499,
+   "bot_share": 0.0776
+  },
+  {
+   "wiki": "enwiki",
+   "hour_ts": "2026-12-26T19:00:00Z",
+   "edits_total": 4223,
+   "bot_edits": 710,
+   "human_edits": 3513,
+   "bot_share": 0.1681
+  },
+  {
+   "wiki": "eswiki",
+   "hour_ts": "2026-12-26T19:00:00Z",
+   "edits_total": 445,
+   "bot_edits": 22,
+   "human_edits": 423,
+   "bot_share": 0.0494
+  },
+  {
+   "wiki": "frwiki",
+   "hour_ts": "2026-12-26T19:00:00Z",
+   "edits_total": 540,
+   "bot_edits": 178,
+   "human_edits": 362,
+   "bot_share": 0.3296
+  },
+  {
+   "wiki": "jawiki",
+   "hour_ts": "2026-12-26T19:00:00Z",
+   "edits_total": 225,
+   "bot_edits": 33,
+   "human_edits": 192,
+   "bot_share": 0.1467
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "generated_at": "2026-12-26T19:34:22.755921+00:00",
+ "rows": [
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-24",
+   "edits": 288,
+   "distinct_editors": 56,
+   "rapid_alternations": 153,
+   "bytes_swing": 66473,
+   "conflict_score": 765
+  },
+  {
+   "wiki": "enwiki",
+   "title": "King (2026 film)",
+   "event_date": "2026-12-24",
+   "edits": 233,
+   "distinct_editors": 103,
+   "rapid_alternations": 138,
+   "bytes_swing": 121554,
+   "conflict_score": 690
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-25",
+   "edits": 202,
+   "distinct_editors": 56,
+   "rapid_alternations": 105,
+   "bytes_swing": 47784,
+   "conflict_score": 525
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-25",
+   "edits": 158,
+   "distinct_editors": 45,
+   "rapid_alternations": 100,
+   "bytes_swing": 83352,
+   "conflict_score": 500
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-24",
+   "edits": 146,
+   "distinct_editors": 7,
+   "rapid_alternations": 74,
+   "bytes_swing": 65402,
+   "conflict_score": 370
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrators' noticeboard/Incidents",
+   "event_date": "2026-12-25",
+   "edits": 148,
+   "distinct_editors": 55,
+   "rapid_alternations": 74,
+   "bytes_swing": 206063,
+   "conflict_score": 370
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Edit filter/False positives/Reports",
+   "event_date": "2026-12-25",
+   "edits": 126,
+   "distinct_editors": 29,
+   "rapid_alternations": 68,
+   "bytes_swing": 135320,
+   "conflict_score": 340
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:Vandalismusmeldung",
+   "event_date": "2026-12-24",
+   "edits": 112,
+   "distinct_editors": 30,
+   "rapid_alternations": 67,
+   "bytes_swing": 51285,
+   "conflict_score": 335
+  },
+  {
+   "wiki": "enwiki",
+   "title": "You Shook Me All Night Long",
+   "event_date": "2026-12-24",
+   "edits": 77,
+   "distinct_editors": 27,
+   "rapid_alternations": 66,
+   "bytes_swing": 29593,
+   "conflict_score": 330
+  },
+  {
+   "wiki": "enwiki",
+   "title": "2026 Chandigarh Municipal Corporation election",
+   "event_date": "2026-12-26",
+   "edits": 135,
+   "distinct_editors": 17,
+   "rapid_alternations": 63,
+   "bytes_swing": 21365,
+   "conflict_score": 315
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism",
+   "event_date": "2026-12-26",
+   "edits": 122,
+   "distinct_editors": 35,
+   "rapid_alternations": 56,
+   "bytes_swing": 36060,
+   "conflict_score": 280
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Teahouse",
+   "event_date": "2026-12-24",
+   "edits": 109,
+   "distinct_editors": 38,
+   "rapid_alternations": 53,
+   "bytes_swing": 85990,
+   "conflict_score": 265
+  },
+  {
+   "wiki": "enwiki",
+   "title": "King (2026 film)",
+   "event_date": "2026-12-25",
+   "edits": 119,
+   "distinct_editors": 50,
+   "rapid_alternations": 53,
+   "bytes_swing": 21206,
+   "conflict_score": 265
+  },
+  {
+   "wiki": "enwiki",
+   "title": "User talk:\u6211\u4e0d\u4f1a\u9000\u7f29",
+   "event_date": "2026-12-26",
+   "edits": 56,
+   "distinct_editors": 7,
+   "rapid_alternations": 52,
+   "bytes_swing": 18997,
+   "conflict_score": 260
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Zaire Franklin",
+   "event_date": "2026-12-25",
+   "edits": 58,
+   "distinct_editors": 36,
+   "rapid_alternations": 51,
+   "bytes_swing": 6405,
+   "conflict_score": 255
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Requests for page protection/Increase",
+   "event_date": "2026-12-25",
+   "edits": 118,
+   "distinct_editors": 42,
+   "rapid_alternations": 51,
+   "bytes_swing": 65642,
+   "conflict_score": 255
+  },
+  {
+   "wiki": "enwiki",
+   "title": "User talk:Ilikeoceanliners123",
+   "event_date": "2026-12-25",
+   "edits": 96,
+   "distinct_editors": 5,
+   "rapid_alternations": 48,
+   "bytes_swing": 27238,
+   "conflict_score": 240
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Talk:Tornadoes of 2026",
+   "event_date": "2026-12-26",
+   "edits": 83,
+   "distinct_editors": 7,
+   "rapid_alternations": 47,
+   "bytes_swing": 27778,
+   "conflict_score": 235
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrators' noticeboard/Incidents",
+   "event_date": "2026-12-24",
+   "edits": 108,
+   "distinct_editors": 40,
+   "rapid_alternations": 45,
+   "bytes_swing": 99966,
+   "conflict_score": 225
+  },
+  {
+   "wiki": "dewiki",
+   "title": "Wikipedia:L\u00f6schkandidaten/25. Dezember 2026",
+   "event_date": "2026-12-25",
+   "edits": 78,
+   "distinct_editors": 30,
+   "rapid_alternations": 43,
+   "bytes_swing": 54414,
+   "conflict_score": 215
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Poet",
+   "event_date": "2026-12-25",
+   "edits": 117,
+   "distinct_editors": 46,
+   "rapid_alternations": 41,
+   "bytes_swing": 491744,
+   "conflict_score": 205
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Village pump (policy)",
+   "event_date": "2026-12-24",
+   "edits": 85,
+   "distinct_editors": 35,
+   "rapid_alternations": 37,
+   "bytes_swing": 161297,
+   "conflict_score": 185
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrators' noticeboard/Incidents",
+   "event_date": "2026-12-26",
+   "edits": 70,
+   "distinct_editors": 33,
+   "rapid_alternations": 33,
+   "bytes_swing": 126409,
+   "conflict_score": 165
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Edit filter/False positives/Reports",
+   "event_date": "2026-12-24",
+   "edits": 67,
+   "distinct_editors": 30,
+   "rapid_alternations": 32,
+   "bytes_swing": 57052,
+   "conflict_score": 160
+  },
+  {
+   "wiki": "enwiki",
+   "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+   "event_date": "2026-12-25",
+   "edits": 73,
+   "distinct_editors": 7,
+   "rapid_alternations": 32,
+   "bytes_swing": 34428,
+   "conflict_score": 160
+  }
+ ]
+}
